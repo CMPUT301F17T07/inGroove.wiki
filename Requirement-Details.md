@@ -29,6 +29,25 @@
     4. The user selects the “-you” option 
     5. The screen displays the user’s profile , the user is given the option to return to the main screen through the navigation drawer 
 
+## Use Case 12: Add Habit Event #
+* User Stories: US 02.01.01, US 02.03.01, US 02.02.01 
+* Goal: Log event for habit, add details such as picture, location… etc.
+* Trigger: User selects habit they have completed
+* Precondition: User knows details of habit they have completed
+* Postcondition: Habit event will display in user history 
+* Basic Flow:  
+  1. User clicks on habit from main habit display
+  2. App display details of that habit
+  3. User selects Log habit event button 
+  4. App displays template for user to input information about habit event
+  5. User enters details optional details: 20 character comment, picture, and/or location and clicks save
+  6. App displays the details of the current habit again
+* Exceptions:  
+  5. User tries to enter more than 20 characters  
+     5.1 App updates character count to zero, and shows toast informing user of the character limit -- none of the entered characters display
+
+
+
 ## Use Case 14: Delete Habit Event #
 * User Stories: US 02.06.01  
 * Goal: Delete a Habit Event  
