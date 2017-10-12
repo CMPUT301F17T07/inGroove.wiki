@@ -83,3 +83,23 @@ User Stories: US 02.06.01
   1. The app is showing the Habit Event  
   2. The User presses the delete button  
   3. The app deletes the Habit Event  
+
+## Use Case 15: Search Habit History #
+User Stories: US 04.02.01, US 04.03.01
+* Goal: User wants to filter their habit history based on keywords
+* Trigger: User launches app
+* Precondition: User must have created habits already
+* Postcondition: User can successfully view habits that contain entered key words
+* Basic Flow:  
+  1. User launches app
+  2. App displays upcoming habits by default
+  3. User selects History tab at top
+  4. App displays scrollable list of past habits 
+  5. User selects magnifying glass icon from app bar
+  6. App displays search bar in place of app name and keyboard for user to enter their query
+  7. User types in words such as habit types or words that may be contained in comments, once finished user hits search on 
+     keyboard
+  8. App displays habits that match the given criteria in scrollable list
+* Exceptions:  
+  7. User enters criteria that does not match any habit  
+      7.1 App shows empty list with message indicating no habits matching that criteria could be found
