@@ -40,6 +40,24 @@ User Stories -
     2. The screen displays the other user’s profile
     3. The user can go back to the habits of people they follow by pressing the back button
 
+## Use Case 9: Follow Someone #
+* User Stories - 05.01.01
+* Goal: Follow another user. 
+* Trigger: User selects the “Find People” options from the navigation drawer. 
+* Precondition:The user wants to follow someone.
+* Postcondition: The user is follow a new person(s). 
+* Basic Flow:
+    1. Main screen displays user’s habits
+    2. User selects the navigation drawer
+    3. The navigation drawer is displayed on the screen
+    4. The user selects the “Find People” option 
+    5. The screen displays the Follow view, and the user is prompted to search for other users in a search bar
+    6. The user searches by some keyword(s) of their choice
+    7. The screen displays the search results
+    8. The user can request to follow users by clicking the plus button beside the displayed user name
+    9. The user can go back by selecting a new option from the navigation drawer, or re-select the search bar to enter new a keyword(s) to search by
+* Exceptions: 
+    6. If there are no results from whatever the user entered, a message asking the user to try searching with a different keyword(s)
  
 ## Use Case 10: View Habit Event #
 User Stories: US 02.04.01
