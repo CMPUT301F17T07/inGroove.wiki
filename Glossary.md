@@ -11,7 +11,11 @@
 * https://drive.google.com/drive/u/1/folders/0AOF2ihJp-cn5Uk9PVA
 
 ### List of Competitive Products:
-* None known at this time
+* Loop - Habit Tracker (Alinson S Xavier)
+* Habit Tracker (App Holdings)
+* Simple Habit Tracker (Marcia Sorin)
+* Goal Tracker & Habit List (Infrasoft)
+* HabitHub - Habit and Goal Tracker (Randome Studios)
 
 ### License
 * This project is available under the MIT License, please see the [LICENSE](https://github.com/CMPUT301F17T07/inGroove/blob/master/LICENSE) document for terms and conditions
