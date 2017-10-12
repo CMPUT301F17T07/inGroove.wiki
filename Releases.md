@@ -1,4 +1,4 @@
-## List of major release dates for inGroove development.
+## A timeline of major deliverables for inGroove development.
 
 ### Project Part 0 - (COMPLETED)
 ##### September 29th, 2017
