@@ -1,7 +1,7 @@
 # Requirement details
 
 ## Use Case 1: #
-* User Stories:  
+User Stories:  
 * Goal:  
 * Trigger:  
 * Precondition:  
@@ -9,7 +9,7 @@
 * Basic Flow:  
 
 ## Use Case 2: #
-* User Stories:  
+User Stories:  
 * Goal:  
 * Trigger:  
 * Precondition:  
@@ -17,7 +17,7 @@
 * Basic Flow:  
 
 ## Use Case 7: View Profile #
-* User Stories - US 03.01.01
+User Stories: US 03.01.01
 * Goal: View your own profile.
 * Trigger: User selects the “-you”option from navigation drawer 
 * Precondition: The user wants to view their own profile.
@@ -27,10 +27,25 @@
     2. User selects the navigation drawer
     3. The navigation drawer is displayed on the screen
     4. The user selects the “-you” option 
-    5. The screen displays the user’s profile , the user is given the option to return to the main screen through the navigation drawer 
+    5. The screen displays the user’s profile , the user is given the option to return to the main screen through the navigation drawer
+ 
+## Use Case 10: View Habit Event #
+User Stories: US 02.04.01
+* Goal: View habit events 
+* Trigger: User launches app
+* Precondition: User knows which habit event they want to view
+* Postcondition: User will be able to see details of habit event
+* Basic Flow:
+  1. User launches app
+  2. App displays upcoming habits
+  3. User selects past tab
+  4. App displays habit events that have been added
+  5. User scrolls and selects habit event they want to view
+  6. App displays details of that habit event
+
 
 ## Use Case 12: Add Habit Event #
-* User Stories: US 02.01.01, US 02.03.01, US 02.02.01 
+User Stories: US 02.01.01, US 02.03.01, US 02.02.01 
 * Goal: Log event for habit, add details such as picture, location… etc.
 * Trigger: User selects habit they have completed
 * Precondition: User knows details of habit they have completed
@@ -47,7 +62,7 @@
      5.1 App updates character count to zero, and shows toast informing user of the character limit -- none of the entered characters display
 
 ## Use Case 13: View Habit History #
-* User Stories: US 04.01.01
+User Stories: US 04.01.01
 * Goal: View your habit history, including not completed habits
 * Trigger: User launches the app
 * Precondition: User has made habits before
@@ -59,7 +74,7 @@
   4. App displays scrollable list of past habits 
 
 ## Use Case 14: Delete Habit Event #
-* User Stories: US 02.06.01  
+User Stories: US 02.06.01  
 * Goal: Delete a Habit Event  
 * Trigger: User presses the Habit delete button  
 * Precondition: The app is showing the Habit Event to be deleted  
