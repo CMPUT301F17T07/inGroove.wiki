@@ -28,6 +28,18 @@ User Stories: US 03.01.01
     3. The navigation drawer is displayed on the screen
     4. The user selects the “-you” option 
     5. The screen displays the user’s profile , the user is given the option to return to the main screen through the navigation drawer
+
+## Use Case 8: View Follower #
+User Stories - 
+* Goal: View a different user’s profile. 
+* Trigger: User clicks on a habit of the person they want to view. 
+* Precondition: The user follows people and is viewing the habits of the people they follow.
+* Postcondition: A different user’s profile is displayed. 
+* Basic Flow:
+    1. User clicks on a habit event of another user 
+    2. The screen displays the other user’s profile
+    3. The user can go back to the habits of people they follow by pressing the back button
+
  
 ## Use Case 10: View Habit Event #
 User Stories: US 02.04.01
