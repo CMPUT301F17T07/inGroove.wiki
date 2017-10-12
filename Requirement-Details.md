@@ -57,7 +57,7 @@ User Stories -
     8. The user can request to follow users by clicking the plus button beside the displayed user name
     9. The user can go back by selecting a new option from the navigation drawer, or re-select the search bar to enter new a keyword(s) to search by
 * Exceptions: 
-  6. If there are no results from whatever the user entered, a message asking the user to try searching with a different keyword(s)
+     - For item 7: If there are no results from whatever the user entered, a message asking the user to try searching with a different keyword(s)
  
 ## Use Case 10: View Habit Event #
 User Stories: US 02.04.01
