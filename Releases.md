@@ -26,9 +26,9 @@
 
 ### Project Part 4
 ##### November 13th, 2017
-* 
+* Working prototype of app running 
 
 
 ### Project Part 5
 ##### December 4th, 2017
-* 
+* Final app ready 
