@@ -133,3 +133,20 @@ User Stories: US 04.02.01, US 04.03.01
 * Exceptions:  
   7. User enters criteria that does not match any habit  
       7.1 App shows empty list with message indicating no habits matching that criteria could be found
+
+## Use Case 16: View Followed Habits #
+* User Stories - US 05.03.01
+* Goal: User wants to view the habit history of the people they follow.
+* Trigger: User selects “-followers” from navigation drawer. 
+* Precondition: User has people who they follow.
+* Postcondition: The habit history of the followed users is displayed.
+* Basic Flow:
+    1. Main screen displays user’s habits
+    2. User selects the navigation drawer
+    3. The navigation drawer is displayed on the screen
+    4. The user selects the “-followers” option 
+    5. The screen displays a list of habits from the people they are following, alongside their own, sorted in chronological order from newest to  oldest 
+    6. The user can go back by selecting a new option from the navigation drawer
+* Exceptions: 
+    - For item 5:  If the the user does not follow anyone, only their own habits will  be displayed 
+
