@@ -1,6 +1,6 @@
 ## Welcome to the inGroove wiki!
 ### Things included:
-*    Requirements Specification
+*    [[Requirements Specification|Requirements]]
 *    User Interface Mockup and Storyboard
-*    Release Planning
-*    Glossary and Information Sources
+*    [[Release Planning|Releases]]
+*    [[Glossary and Information Sources|Glossary]]
