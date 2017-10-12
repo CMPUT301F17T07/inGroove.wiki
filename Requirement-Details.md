@@ -23,11 +23,11 @@
 * Precondition: The user wants to view their own profile.
 * Postcondition: The user’s profile is displayed.
 * Basic Flow:
-    1. Main screen displays user’s habits
-    2. User selects the navigation drawer
-    3. The navigation drawer is displayed on the screen
-    4. The user selects the “-you” option 
-    5. The screen displays the user’s profile , the user is given the option to return to the main screen through the navigation drawer 
+  1. Main screen displays user’s habits
+  2. User selects the navigation drawer
+  3. The navigation drawer is displayed on the screen
+  4. The user selects the “-you” option 
+  5. The screen displays the user’s profile , the user is given the option to return to the main screen through the navigation drawer 
 
 ## Use Case 14: Delete Habit Event #
 * User Stories:  
