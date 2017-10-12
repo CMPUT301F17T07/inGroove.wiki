@@ -14,4 +14,4 @@
 * None known at this time
 
 ### License
-* This project is available under the MIT License, please see the [LICENSE](inGroove/LICENSE) document for terms and conditions
+* This project is available under the MIT License, please see the [LICENSE](https://github.com/CMPUT301F17T07/inGroove/blob/master/LICENSE) document for terms and conditions
