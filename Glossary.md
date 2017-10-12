@@ -14,4 +14,4 @@
 * None known at this time
 
 ### License
-* This project is available under the MIT License, please see the LICENSE document for terms and conditions
+* This project is available under the MIT License, please see the [LICENSE](inGroove/LICENSE) document for terms and conditions
