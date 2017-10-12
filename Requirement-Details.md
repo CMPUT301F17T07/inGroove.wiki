@@ -46,7 +46,17 @@
   5. User tries to enter more than 20 characters  
      5.1 App updates character count to zero, and shows toast informing user of the character limit -- none of the entered characters display
 
-
+## Use Case 13: View Habit History #
+* User Stories: US 04.01.01
+* Goal: View your habit history, including not completed habits
+* Trigger: User launches the app
+* Precondition: User has made habits before
+* Postcondition: User can successfully scroll through their past habits
+* Basic Flow:  
+  1. User launches app
+  2. App displays upcoming habits by default
+  3. User selects History tab at top
+  4. App displays scrollable list of past habits 
 
 ## Use Case 14: Delete Habit Event #
 * User Stories: US 02.06.01  
