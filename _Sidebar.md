@@ -1,6 +1,5 @@
 # [inGroove wiki](Home)
 * [Requirements](Requirements)
-  * Requirements 1-5
-  * Requirements 6-10
+  * [Requirement Details](Requirement-Details)
 * [Releases](Releases)
 * [Glossary](Glossary)
