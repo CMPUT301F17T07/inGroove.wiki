@@ -30,12 +30,12 @@
     5. The screen displays the user’s profile , the user is given the option to return to the main screen through the navigation drawer 
 
 ## Use Case 14: Delete Habit Event #
-* User Stories:  
-* Goal:  
-* Trigger:  
-* Precondition:  
-* Postcondition:  
+* User Stories: US 02.06.01  
+* Goal: Delete a Habit Event  
+* Trigger: User presses the Habit delete button  
+* Precondition: The app is showing the Habit Event to be deleted  
+* Postcondition: The Habit Event is deleted  
 * Basic Flow:  
-  1.  
-  2.  
-  3.  
+  1. The app is showing the Habit Event  
+  2. The User presses the delete button  
+  3. The app deletes the Habit Event  
