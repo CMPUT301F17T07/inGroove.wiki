@@ -1,5 +1,14 @@
 ## List of major release dates for inGroove development.
 
+### Project Part 0 - (COMPLETED)
+##### September 29th, 2017
+* Form development team
+
+### Project Part 1 - (COMPLETED)
+##### October 6th, 2017
+* Create git repository for project
+* Name app
+
 ### Project Part 2
 ##### October 13th, 2017
 * Detailed list of use cases
