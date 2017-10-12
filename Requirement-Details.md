@@ -30,7 +30,7 @@ User Stories: US 03.01.01
     5. The screen displays the user’s profile , the user is given the option to return to the main screen through the navigation drawer
 
 ## Use Case 8: View Follower #
-User Stories - 
+User Stories - US 03.01.01
 * Goal: View a different user’s profile. 
 * Trigger: User clicks on a habit of the person they want to view. 
 * Precondition: The user follows people and is viewing the habits of the people they follow.
