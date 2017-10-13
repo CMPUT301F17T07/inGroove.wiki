@@ -12,14 +12,13 @@ User Stories:  US 01.01.01, US 01.02.01, US 01.06.01
     3. System prompts for the habit title and what date(s) the habit should be done on.
     4. User inputs habit information and saves.
     5. The user is brought back to the main screen.
-* Exceptions:
-
-4)No habit information is provided.
-4.1 - User doesn’t leave the add screen until information is given.
-4.2 - A cancel option is given so the user can return without saving.
-4) Title or Reason is longer than 20 characters
-4.3 - Cutoff string at 20 characters.
-4.4 - Warn the user the string is too large.
+* Exceptions:  
+4)No habit information is provided.  
+4.1 - User doesn’t leave the add screen until information is given.  
+4.2 - A cancel option is given so the user can return without saving.  
+4) Title or Reason is longer than 20 characters  
+4.3 - Cutoff string at 20 characters.  
+4.4 - Warn the user the string is too large.  
 
 
 ## Use Case 2: View habit details #
