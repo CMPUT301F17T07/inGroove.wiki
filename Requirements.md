@@ -10,7 +10,7 @@ A list of detailed use cases.
   * Related user stories: US 01.05.01  
 * [Use Case: See today’s habits](Requirement-Details#Use-Case-See-today’s-habits)    
   * Related user stories: US 01.07.01  
-* [Use Case: View habit statistical status](Requirement-Details#Use-Case-View-habit-statistical-status)    
+* [Use Case: View habit statistical status](Requirement-Details#use-case-view-habit-statistical-status)    
   * Related user stories: US 01.08.01  
 * [Use Case: View Profile](Requirement-Details#Use-Case-View-Profile)
   * Related user stories: US 03.01.01  
