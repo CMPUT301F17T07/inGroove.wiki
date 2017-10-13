@@ -135,16 +135,13 @@ User Stories - US 03.01.01
 ## Use Case 10: View Habit Event #
 User Stories: US 02.04.01
 * Goal: View habit events 
-* Trigger: User launches app
+* Trigger: User selects past tab
 * Precondition: User knows which habit event they want to view
 * Postcondition: User will be able to see details of habit event
 * Basic Flow:
-  1. User launches app
-  2. App displays upcoming habits
-  3. User selects past tab
-  4. App displays habit events that have been added
-  5. User scrolls and selects habit event they want to view
-  6. App displays details of that habit event
+  1. App displays habit events that have been added
+  2. User scrolls and selects habit event they want to view
+  3. App displays details of that habit event
 
 ## Use Case 11: Approve Follow requests #  
 * User Stories - US 05.02.01  
