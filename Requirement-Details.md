@@ -73,6 +73,20 @@ User Stories: US 02.04.01
   5. User scrolls and selects habit event they want to view
   6. App displays details of that habit event
 
+## Use Case 11: Approve Follow requests #  
+* User Stories - US 05.02.01  
+* Goal: User Approves a follow request  
+* Trigger: a follow request is made by another User  
+* Precondition: another User has requested to follow you  
+* Postcondition: The User is being followed by the other User  
+* Basic Flow:  
+  1. The app notifies the User that they have a follow request  
+  2. The User opens the app  
+  3. The User selects the follow request  
+  4. The app prompts the User to approve or reject the follow request  
+  5. The User approves the follow request  
+  6. The app adds the other User to the Users Followers  
+
 
 ## Use Case 12: Add Habit Event #
 User Stories: US 02.01.01, US 02.03.01, US 02.02.01 
@@ -149,4 +163,3 @@ User Stories: US 04.02.01, US 04.03.01
     6. The user can go back by selecting a new option from the navigation drawer
 * Exceptions: 
     - For item 5:  If the the user does not follow anyone, only their own habits will  be displayed 
-
