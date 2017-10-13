@@ -88,6 +88,21 @@ User Stories: US 02.04.01
   6. The app adds the other User to the Users Followers  
 
 
+## Use Case 17: Reject Follow requests #  
+* User Stories 
+* Goal: User Reject a follow request  
+* Trigger: a follow request is made by another User  
+* Precondition: another User has requested to follow you  
+* Postcondition: The User is not being followed by the other User  
+* Basic Flow:  
+  1. The app notifies the User that they have a follow request  
+  2. The User opens the app  
+  3. The User selects the follow request  
+  4. The app prompts the User to approve or reject the follow request  
+  5. The User rejects the follow request  
+  6. The app adds the other User to the Users Followers
+
+
 ## Use Case 12: Add Habit Event #
 User Stories: US 02.01.01, US 02.03.01, US 02.02.01 
 * Goal: Log event for habit, add details such as picture, location… etc.
