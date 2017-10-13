@@ -127,7 +127,7 @@ User Stories - US 03.01.01
     5. The screen displays a list of habits from the people they are following, alongside their own, sorted in chronological order from newest to  oldest 
     6. The user can go back by selecting a new option from the navigation drawer
 * Exceptions: 
-    - For item 5:  If the the user does not follow anyone, only their own habits will  be displayed  
+    5. - If the the user does not follow anyone, only their own habits will  be displayed  
 
 ## Use Case: View Map of Recent Followed Habit Events #
 * User Story - US 06.03.01
@@ -158,7 +158,7 @@ User Stories - US 03.01.01
     8. The user can request to follow users by clicking the plus button beside the displayed user name
     9. The user can go back by selecting a new option from the navigation drawer, or re-select the search bar to enter new a keyword(s) to search by
 * Exceptions: 
-     - For item 7: If there are no results from whatever the user entered, a message asking the user to try searching with a different keyword(s)
+    7. - If there are no results from whatever the user entered, a message asking the user to try searching with a different keyword(s)
  
 ## Use Case: Approve Follow requests #  
 * User Stories - US 05.02.01  
@@ -201,9 +201,9 @@ User Stories: US 02.01.01, US 02.03.01, US 02.02.01, US 06.01.01
   4. App displays template for user to input information about habit event
   5. User enters details optional details: 20 character comment, picture, and/or location and clicks save
   6. App displays the details of the current habit again
-* Exceptions:  
-  5. User tries to enter more than 20 characters  
-     5.1 App updates character count to zero, and shows toast informing user of the character limit -- none of the entered characters display
+* Exceptions:    
+  5 - User tries to enter more than 20 characters  
+     5.1 -  App updates character count to zero, and shows toast informing user of the character limit -- none of the entered characters display
 
 ## Use Case: View Habit Event #
 User Stories: US 02.04.01
