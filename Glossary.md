@@ -5,7 +5,12 @@
 
 **Habit** - a one time, or recurring goal you wish to follow. Some habits may be "eat breakfast", "exercise dog", "call family" for example.
 
-**Habit Events** - a log of the completion of a particular habit occurrence. The event may contain information about the particular occurrence such as, photos, comments, and/or its location.
+**Habit Events** - a log of the completion or miss of a particular habit occurrence. The event may contain information about the particular occurrence such as, photos, comments, and/or its location.
+
+**User** - a person who currently has an account in the application and uses its functions
+
+**Follower** - A user who follows you in the app. Followers can see your habit events as they are published.
+
 
 ### Team Google Drive
 * https://drive.google.com/drive/u/1/folders/0AOF2ihJp-cn5Uk9PVA
