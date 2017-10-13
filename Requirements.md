@@ -30,7 +30,7 @@ A list of detailed use cases.
   * Related user stories: US 02.01.01, US 02.03.01, US 02.02.01
 * [Use Case: View Habit Event](Requirement-Details#use-case-view-habit-event) 
   * Related user stories: US 02.04.01
-* [Use Case: Edit Habit Event](Requirement-Details#
+* [Use Case: Edit Habit Event](Requirement-Details#Use-Case-Edit-Habit-Event)  
   * Related user stories: US 02.05.01
 * [Use Case: Delete Habit Event](Requirement-Details#use-case-delete-habit-event)
   * Related user stories: US 02.06.01  
