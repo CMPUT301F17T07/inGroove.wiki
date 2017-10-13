@@ -1,20 +1,80 @@
 # Requirement details
 
-## Use Case 1: #
-User Stories:  
-* Goal:  
-* Trigger:  
-* Precondition:  
-* Postcondition:  
+## Use Case 1: Add a new habit#
+User Stories:  US 01.01.01, US 01.02.01, US 01.06.01
+* Goal:  Add a new habit.
+* Trigger:  User opens the app
+* Precondition:  User knows what habit they want to add.
+* Postcondition:  A new habit is scheduled.
 * Basic Flow:  
+    1. Main screen displays the user’s habits.
+    2. User decides to add a new habit
+    3. System prompts for the habit title and what date(s) the habit should be done on.
+    4. User inputs habit information and saves.
+    5. The user is brought back to the main screen.
+* Exceptions:
+    4.  No habit information is provided.
+	4.1 - User doesn’t leave the add screen until information is given.
+	4.2 - A cancel option is given so the user can return without saving.
+    4. Title or Reason is longer than 20 characters
+	4.3 - Cutoff string at 20 characters.
+	4.4 - Warn the user the string is too large.
 
-## Use Case 2: #
-User Stories:  
-* Goal:  
-* Trigger:  
-* Precondition:  
-* Postcondition:  
+
+## Use Case 2: View habit details#
+User Stories:  US 01.03.01
+* Goal:  View an existing habit.
+* Trigger:  User opens the app
+* Precondition:  User knows what habit they want to view.
+* Postcondition:  The user will see the habit they want to see.
 * Basic Flow:  
+    1. User opens app and is brought to the main screen.
+    2. Main screen displays the user’s habits.
+    3. The user chooses the habit they want to view by tapping it.
+    4. The screen changes to display the habit and its info, such as dates and times.  The user is given an option to 
+       return to the main screen.
+
+## Use Case 3: Edit habit details#
+User Stories:  US 01.04.01
+* Goal:  Edit an existing habit.
+* Trigger:  User opens the app
+* Precondition:  User knows what habit they want to edit.
+* Postcondition:  A habit will have its fields changed.
+* Basic Flow:  
+    1. User opens app and is brought to the main screen.
+    2. Main screen displays the user’s habits.
+    3. The user chooses the habit they want to view by tapping it.
+    4. The system gives the user the option to return to the main menu or edit the habit.
+    5. The user taps on the edit button
+    6. The information in the habit is displayed and can be edited by the user through prompts.
+    7. The user edits the fields they want.  The screen will have a save-and-return option.
+    8. The user taps the save button and is brought back to the view-habit screen.
+* Exceptions:
+    7. The user empties a field such as dates or title.
+	7.1 - User can’t leave the edit screen until information is given.
+	7.2 - A cancel option is given so the user can return without saving.
+
+## Use Case 4: Delete a habit#
+User Stories:  US 01.05.01
+* Goal:  Remove an existing habit.
+* Trigger:  User opens the app
+* Precondition:  User knows what habit they want to delete.
+* Postcondition:  An existing habit will be removed.
+* Basic Flow:  
+    1. Main screen displays the user’s habits.
+    2. The user chooses the habit they want to delete by left swiping and choosing the delete option
+    3. The habit is deleted and the user is brought back to the main screen.
+
+## Use Case 5: See today’s habits#
+User Stories:  US 01.07.01
+* Goal:  View the current day’s habits.
+* Trigger:  User opens the app
+* Precondition:  The user wants to see today’s habits
+* Postcondition:  The current dates habits are displayed
+* Basic Flow:  
+    1. Main screen displays the user’s habits. The current day's habits are highlighted first.
+
+
 
 ## Use Case 7: View Profile #
 User Stories: US 03.01.01
