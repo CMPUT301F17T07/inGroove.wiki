@@ -41,6 +41,4 @@ A list of detailed use cases.
 * [Use Case: View Map of Habit Events](Requirement-Details#Use-Case-View-Map-Users-of-Habit-Events)
   * Related user stories: US 06.02.01  
 * [Use Case: View Habit Events Within 5km of User](Requirement-Details#Use-Case-View-Habit-Events-Within-5km-of-User)  
-  * Related user stories: US 06.04.01  
-* Use Case : 
-  * Related user stories:  
+  * Related user stories: US 06.04.01   
