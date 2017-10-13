@@ -27,8 +27,12 @@
 ### Project Part 4
 ##### November 13th, 2017
 * Working prototype of app running 
+* Habits and habit events for one user
+* Use cases to be functional: 1, 2, 3, 4, 5, 6, 7, 10, 12, 13, 14, 15
 
 
 ### Project Part 5
 ##### December 4th, 2017
+* Social habit functionality 
 * Final app ready 
+* Use cases to be functional: 8, 9, 11, 16, 17
