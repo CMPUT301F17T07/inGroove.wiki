@@ -129,7 +129,7 @@ User Stories - US 03.01.01
 * Exceptions: 
     - For item 5:  If the the user does not follow anyone, only their own habits will  be displayed  
 
-## Use Case: View Map of Recent Followed Habit Events.#
+## Use Case: View Map of Recent Followed Habit Events #
 * User Story - US 06.03.01
 * Goal: To view a map that highlights recent habit events of people the user is following.
 * Trigger: The user selects the map option
