@@ -8,7 +8,7 @@ A list of detailed use cases.
   * Related user stories: US 01.04.01  
 * [Use Case: Delete a habit](Requirement-Details#use-case-delete-a-habit)    
   * Related user stories: US 01.05.01  
-* [Use Case: See today’s habits](Requirement-Details#use-case-see-today’s-habits)    
+* [Use Case: See today’s habits](Requirement-Details#use-case-see-todays-habits)    
   * Related user stories: US 01.07.01  
 * [Use Case: View habit statistical status](Requirement-Details#use-case-view-habit-statistical-status)    
   * Related user stories: US 01.08.01  
