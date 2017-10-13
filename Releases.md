@@ -33,6 +33,6 @@
 
 ### Project Part 5
 ##### December 4th, 2017
-* Social habit functionality 
 * Final app ready 
+* Social habit functionality 
 * Use cases to be functional: 8, 9, 11, 16, 17, 18, 19
