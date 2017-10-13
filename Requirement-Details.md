@@ -13,6 +13,7 @@ User Stories:  US 01.01.01, US 01.02.01, US 01.06.01
     4. User inputs habit information and saves.
     5. The user is brought back to the main screen.
 * Exceptions:
+
 4)No habit information is provided.
 4.1 - User doesn’t leave the add screen until information is given.
 4.2 - A cancel option is given so the user can return without saving.
@@ -50,9 +51,10 @@ User Stories:  US 01.04.01
     7. The user edits the fields they want.  The screen will have a save-and-return option.
     8. The user taps the save button and is brought back to the view-habit screen.
 * Exceptions:
-    7. The user empties a field such as dates or title.
-	7.1 - User can’t leave the edit screen until information is given.
-	7.2 - A cancel option is given so the user can return without saving.
+
+7) The user empties a field such as dates or title.
+7.1 - User can’t leave the edit screen until information is given.
+7.2 - A cancel option is given so the user can return without saving.
 
 ## Use Case 4: Delete a habit #
 User Stories:  US 01.05.01
