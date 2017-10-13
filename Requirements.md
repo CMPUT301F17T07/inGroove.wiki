@@ -1,7 +1,7 @@
 A list of detailed use cases.
 
-1. Use Case 1:
-2. Use Case 2:
+* Use Case 1:
+* Use Case 2:
 3. Use Case 3:
 4. Use Case 4:
 5. Use Case 5:
@@ -16,3 +16,5 @@ A list of detailed use cases.
 14. [Use Case 14: Delete Habit Event](Requirement-Details#use-case-14-delete-habit-event)
 15. [Use Case 15: Search Habit History](Requirement-Details#use-case-15-search-habit-history)
 16. Use Case 16:
+17. Use Case 17:
+18.
