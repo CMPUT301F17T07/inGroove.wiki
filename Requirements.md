@@ -9,7 +9,7 @@ A list of detailed use cases.
 7. Use Case 7:
 8. Use Case 8:
 9. Use Case 9:
-10. Use Case 10:
+10. [Use Case 10: View Habit Event](Requirement-Details#use-case-10-view-habit-event)
 11. Use Case 11:
 12. Use Case 12:
 13. Use Case 13:
