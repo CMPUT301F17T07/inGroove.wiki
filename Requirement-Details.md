@@ -1,6 +1,6 @@
 # Requirement details
 
-## Use Case 1: Add a new habit#
+## Use Case 1: Add a new habit #
 User Stories:  US 01.01.01, US 01.02.01, US 01.06.01
 * Goal:  Add a new habit.
 * Trigger:  User opens the app
@@ -21,7 +21,7 @@ User Stories:  US 01.01.01, US 01.02.01, US 01.06.01
 	4.4 - Warn the user the string is too large.
 
 
-## Use Case 2: View habit details#
+## Use Case 2: View habit details #
 User Stories:  US 01.03.01
 * Goal:  View an existing habit.
 * Trigger:  User opens the app
@@ -34,7 +34,7 @@ User Stories:  US 01.03.01
     4. The screen changes to display the habit and its info, such as dates and times.  The user is given an option to 
        return to the main screen.
 
-## Use Case 3: Edit habit details#
+## Use Case 3: Edit habit details #
 User Stories:  US 01.04.01
 * Goal:  Edit an existing habit.
 * Trigger:  User opens the app
@@ -54,7 +54,7 @@ User Stories:  US 01.04.01
 	7.1 - User can’t leave the edit screen until information is given.
 	7.2 - A cancel option is given so the user can return without saving.
 
-## Use Case 4: Delete a habit#
+## Use Case 4: Delete a habit #
 User Stories:  US 01.05.01
 * Goal:  Remove an existing habit.
 * Trigger:  User opens the app
@@ -65,7 +65,7 @@ User Stories:  US 01.05.01
     2. The user chooses the habit they want to delete by left swiping and choosing the delete option
     3. The habit is deleted and the user is brought back to the main screen.
 
-## Use Case 5: See today’s habits#
+## Use Case 5: See today’s habits #
 User Stories:  US 01.07.01
 * Goal:  View the current day’s habits.
 * Trigger:  User opens the app
@@ -74,7 +74,20 @@ User Stories:  US 01.07.01
 * Basic Flow:  
     1. Main screen displays the user’s habits. The current day's habits are highlighted first.
 
-
+## Use Case 6: View habit statistical status #
+User Stories:  US 01.08.01
+* Goal:  View a habit's statistics.
+* Trigger:  User opens the app
+* Precondition:  User knows what habit statistic they want to view.
+* Postcondition:  The habit statistics are displayed.
+* Basic Flow:  
+    1. Main screen displays the user’s habits.
+    2. The user chooses the habit they want to view.
+    3. The screen changes to display the habit.  The user is given the option to view the habits statistics.
+    4. The user chooses to see the habit statistics.
+    5. A new screen shows the user how many times they’ve done the habit and how often they’ve missed.  Other visuals 
+       are given to track the statistics.
+    6. The user is given the option to return to the habit detail screen.
 
 ## Use Case 7: View Profile #
 User Stories: US 03.01.01
