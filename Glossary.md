@@ -11,10 +11,6 @@
 
 **Follower** - A user who follows you in the app. Followers can see your habit events as they are published.
 
-
-### Team Google Drive
-* https://drive.google.com/drive/u/1/folders/0AOF2ihJp-cn5Uk9PVA
-
 ### List of Competitive Products:
 * Loop - Habit Tracker (Alinson S Xavier)
 * Habit Tracker (App Holdings)
@@ -24,3 +20,7 @@
 
 ### License
 * This project is available under the MIT License, please see the [LICENSE](https://github.com/CMPUT301F17T07/inGroove/blob/master/LICENSE) document for terms and conditions
+
+### Team Google Drive
+* This link is for the convenience of the members of the project, no deliverables are to be posted inside this link. The TA can effectively ignore this link.
+* https://drive.google.com/drive/u/1/folders/0AOF2ihJp-cn5Uk9PVA
