@@ -11,8 +11,8 @@ A list of detailed use cases.
 9. Use Case 9:
 10. [Use Case 10: View Habit Event](Requirement-Details#use-case-10-view-habit-event)
 11. Use Case 11:
-12. Use Case 12:
-13. Use Case 13:
+12. [Use Case 12: Add Habit Event](Requirement-Details#use-case-12-add-habit-event)
+13. [Use Case 13: View Habit History](Requirement-Details#use-case-13-view-habit-history)
 14. [Use Case 14: Delete Habit Event](Requirement-Details#use-case-14-delete-habit-event)
-15. Use Case 15:
+15. [Use Case 15: Search Habit History](Requirement-Details#use-case-15-search-habit-history)
 16. Use Case 16:
