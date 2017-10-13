@@ -189,7 +189,7 @@ User Stories - US 03.01.01
   6. The app adds the other User to the Users Followers
 
 ## Use Case: Add Habit Event #
-User Stories: US 02.01.01, US 02.03.01, US 02.02.01 
+User Stories: US 02.01.01, US 02.03.01, US 02.02.01, US 06.01.01 
 * Goal: Log event for habit, add details such as picture, location… etc.
 * Trigger: User selects habit they have completed
 * Precondition: User knows details of habit they have completed
