@@ -129,6 +129,18 @@ User Stories - US 03.01.01
 * Exceptions: 
     - For item 5:  If the the user does not follow anyone, only their own habits will  be displayed  
 
+## Use Case: View Map of Recent Followed Habit Events.#
+* User Story - US 06.03.01
+* Goal: To view a map that highlights recent habit events of people the user is following.
+* Trigger: The user selects the map option
+* Precondition: The user wants to view the map.
+* Postcondition: A map showing recent habits of people the users following.
+* Basic Flow:
+    1. From the main menu the user selects the map option
+    2. The map displays the user’s habit events.
+    3. The users selects the Followed option
+    4. The map displays the recent followed habit events.
+
 ## Use Case: Follow Someone #
 * User Stories - 05.01.01
 * Goal: Follow another user. 
@@ -248,3 +260,30 @@ User Stories: US 04.02.01, US 04.03.01
 * Exceptions:  
   7. User enters criteria that does not match any habit  
       7.1 App shows empty list with message indicating no habits matching that criteria could be found
+
+## Use Case View Map Users of Habit Events #
+* User Story - US 06.02.01
+* Goal: View a map with my habit history on it
+* Trigger: User presses the map option
+* Precondition: User wants to view map of habit events within 5km of them
+* Postcondition: User is seeing map with habit events within 5km 
+* Basic Flow:
+    1. From the main menu the users selects the map option
+    2. The map displays the user’s habit events.
+    3. The user selects the me option 
+    4. A map with all the user’s habit locations is displayed
+
+## Use Case: View Habit Events Within 5km of User #
+* User Story - US 06.04.01
+* Goal: View User’s habit events and habit events of followed User’s occurring within 5km of User
+* Trigger: User selects Map View 
+* Precondition: User wants to view map of habit events within 5km of them
+* Postcondition: User is seeing map with habit events within 5km 
+* Basic Flow:
+    1. Main screen displays user’s habits
+    2. User selects the navigation drawer
+    3. The navigation drawer is displayed on the screen
+    4. The user selects the “Map View” option 
+    5. The screen displays the Map View
+    6. User selects the Distance option 
+    7. Habits of the User and those they follow within 5km of the User’s location are displayed on the map 
