@@ -1,6 +1,6 @@
 # Requirement details
 
-## Use Case 1: Add a new habit #
+## Use Case: Add a new habit #
 User Stories:  US 01.01.01, US 01.02.01, US 01.06.01
 * Goal:  Add a new habit.
 * Trigger:  User opens the app
@@ -21,7 +21,7 @@ User Stories:  US 01.01.01, US 01.02.01, US 01.06.01
 4.4 - Warn the user the string is too large.  
 
 
-## Use Case 2: View habit details #
+## Use Case: View habit details #
 User Stories:  US 01.03.01
 * Goal:  View an existing habit.
 * Trigger:  User opens the app
@@ -34,7 +34,7 @@ User Stories:  US 01.03.01
     4. The screen changes to display the habit and its info, such as dates and times.  The user is given an option to 
        return to the main screen.
 
-## Use Case 3: Edit habit details #
+## Use Case: Edit habit details #
 User Stories:  US 01.04.01
 * Goal:  Edit an existing habit.
 * Trigger:  User opens the app
@@ -54,7 +54,7 @@ User Stories:  US 01.04.01
 7.1 - User can’t leave the edit screen until information is given.  
 7.2 - A cancel option is given so the user can return without saving.  
 
-## Use Case 4: Delete a habit #
+## Use Case: Delete a habit #
 User Stories:  US 01.05.01
 * Goal:  Remove an existing habit.
 * Trigger:  User opens the app
@@ -65,7 +65,7 @@ User Stories:  US 01.05.01
     2. The user chooses the habit they want to delete by left swiping and choosing the delete option
     3. The habit is deleted and the user is brought back to the main screen.
 
-## Use Case 5: See today’s habits #
+## Use Case: See today’s habits #
 User Stories:  US 01.07.01
 * Goal:  View the current day’s habits.
 * Trigger:  User opens the app
@@ -74,7 +74,7 @@ User Stories:  US 01.07.01
 * Basic Flow:  
     1. Main screen displays the user’s habits. The current day's habits are highlighted first.
 
-## Use Case 6: View habit statistical status #
+## Use Case: View habit statistical status #
 User Stories:  US 01.08.01
 * Goal:  View a habit's statistics.
 * Trigger:  User opens the app
@@ -89,7 +89,7 @@ User Stories:  US 01.08.01
        are given to track the statistics.
     6. The user is given the option to return to the habit detail screen.
 
-## Use Case 7: View Profile #
+## Use Case: View Profile #
 User Stories: US 03.01.01
 * Goal: View your own profile.
 * Trigger: User selects the “-you”option from navigation drawer 
@@ -102,7 +102,7 @@ User Stories: US 03.01.01
     4. The user selects the “-you” option 
     5. The screen displays the user’s profile , the user is given the option to return to the main screen through the navigation drawer
 
-## Use Case 8: View Follower #
+## Use Case: View Follower #
 User Stories - US 03.01.01
 * Goal: View a different user’s profile. 
 * Trigger: User clicks on a habit of the person they want to view. 
@@ -113,7 +113,23 @@ User Stories - US 03.01.01
     2. The screen displays the other user’s profile
     3. The user can go back to the habits of people they follow by pressing the back button
 
-## Use Case 9: Follow Someone #
+## Use Case: View Followed Habits #
+* User Stories - US 05.03.01
+* Goal: User wants to view the habit history of the people they follow.
+* Trigger: User selects “-followers” from navigation drawer. 
+* Precondition: User has people who they follow.
+* Postcondition: The habit history of the followed users is displayed.
+* Basic Flow:
+    1. Main screen displays user’s habits
+    2. User selects the navigation drawer
+    3. The navigation drawer is displayed on the screen
+    4. The user selects the “-followers” option 
+    5. The screen displays a list of habits from the people they are following, alongside their own, sorted in chronological order from newest to  oldest 
+    6. The user can go back by selecting a new option from the navigation drawer
+* Exceptions: 
+    - For item 5:  If the the user does not follow anyone, only their own habits will  be displayed  
+
+## Use Case: Follow Someone #
 * User Stories - 05.01.01
 * Goal: Follow another user. 
 * Trigger: User selects the “Find People” options from the navigation drawer. 
@@ -132,18 +148,7 @@ User Stories - US 03.01.01
 * Exceptions: 
      - For item 7: If there are no results from whatever the user entered, a message asking the user to try searching with a different keyword(s)
  
-## Use Case 10: View Habit Event #
-User Stories: US 02.04.01
-* Goal: View habit events 
-* Trigger: User selects past tab
-* Precondition: User knows which habit event they want to view
-* Postcondition: User will be able to see details of habit event
-* Basic Flow:
-  1. App displays habit events that have been added
-  2. User scrolls and selects habit event they want to view
-  3. App displays details of that habit event
-
-## Use Case 11: Approve Follow requests #  
+## Use Case: Approve Follow requests #  
 * User Stories - US 05.02.01  
 * Goal: User Approves a follow request  
 * Trigger: a follow request is made by another User  
@@ -157,8 +162,7 @@ User Stories: US 02.04.01
   5. The User approves the follow request  
   6. The app adds the other User to the Users Followers  
 
-
-## Use Case 17: Reject Follow requests #  
+## Use Case: Reject Follow requests #  
 * User Stories 
 * Goal: User Reject a follow request  
 * Trigger: a follow request is made by another User  
@@ -172,8 +176,7 @@ User Stories: US 02.04.01
   5. The User rejects the follow request  
   6. The app adds the other User to the Users Followers
 
-
-## Use Case 12: Add Habit Event #
+## Use Case: Add Habit Event #
 User Stories: US 02.01.01, US 02.03.01, US 02.02.01 
 * Goal: Log event for habit, add details such as picture, location… etc.
 * Trigger: User selects habit they have completed
@@ -190,7 +193,31 @@ User Stories: US 02.01.01, US 02.03.01, US 02.02.01
   5. User tries to enter more than 20 characters  
      5.1 App updates character count to zero, and shows toast informing user of the character limit -- none of the entered characters display
 
-## Use Case 13: View Habit History #
+## Use Case: View Habit Event #
+User Stories: US 02.04.01
+* Goal: View habit events 
+* Trigger: User selects past tab
+* Precondition: User knows which habit event they want to view
+* Postcondition: User will be able to see details of habit event
+* Basic Flow:
+  1. App displays habit events that have been added
+  2. User scrolls and selects habit event they want to view
+  3. App displays details of that habit event
+
+
+## Use Case: Delete Habit Event #
+User Stories: US 02.06.01  
+* Goal: Delete a Habit Event  
+* Trigger: User presses the Habit delete button  
+* Precondition: The app is showing the Habit Event to be deleted  
+* Postcondition: The Habit Event is deleted  
+* Basic Flow:  
+  1. The app is showing the Habit Event  
+  2. The User presses the delete button  
+  3. The app deletes the Habit Event  
+
+
+## Use Case: View Habit History #
 User Stories: US 04.01.01
 * Goal: View your habit history, including not completed habits
 * Trigger: User launches the app
@@ -202,18 +229,7 @@ User Stories: US 04.01.01
   3. User selects History tab at top
   4. App displays scrollable list of past habits 
 
-## Use Case 14: Delete Habit Event #
-User Stories: US 02.06.01  
-* Goal: Delete a Habit Event  
-* Trigger: User presses the Habit delete button  
-* Precondition: The app is showing the Habit Event to be deleted  
-* Postcondition: The Habit Event is deleted  
-* Basic Flow:  
-  1. The app is showing the Habit Event  
-  2. The User presses the delete button  
-  3. The app deletes the Habit Event  
-
-## Use Case 15: Search Habit History #
+## Use Case: Search Habit History #
 User Stories: US 04.02.01, US 04.03.01
 * Goal: User wants to filter their habit history based on keywords
 * Trigger: User launches app
@@ -232,19 +248,3 @@ User Stories: US 04.02.01, US 04.03.01
 * Exceptions:  
   7. User enters criteria that does not match any habit  
       7.1 App shows empty list with message indicating no habits matching that criteria could be found
-
-## Use Case 16: View Followed Habits #
-* User Stories - US 05.03.01
-* Goal: User wants to view the habit history of the people they follow.
-* Trigger: User selects “-followers” from navigation drawer. 
-* Precondition: User has people who they follow.
-* Postcondition: The habit history of the followed users is displayed.
-* Basic Flow:
-    1. Main screen displays user’s habits
-    2. User selects the navigation drawer
-    3. The navigation drawer is displayed on the screen
-    4. The user selects the “-followers” option 
-    5. The screen displays a list of habits from the people they are following, alongside their own, sorted in chronological order from newest to  oldest 
-    6. The user can go back by selecting a new option from the navigation drawer
-* Exceptions: 
-    - For item 5:  If the the user does not follow anyone, only their own habits will  be displayed 
