@@ -12,7 +12,7 @@ User Stories:  US 01.01.01, US 01.02.01, US 01.06.01
     3. System prompts for the habit title and what date(s) the habit should be done on.
     4. User inputs habit information and saves.
     5. The user is brought back to the main screen.
-* Exceptions:  
+* Exceptions:    
 4 - No habit information is provided.  
 4.1 - User doesn’t leave the add screen until information is given.  
 4.2 - A cancel option is given so the user can return without saving.  
@@ -126,8 +126,8 @@ User Stories - US 03.01.01
     4. The user selects the “-followers” option 
     5. The screen displays a list of habits from the people they are following, alongside their own, sorted in chronological order from newest to  oldest 
     6. The user can go back by selecting a new option from the navigation drawer
-* Exceptions: 
-    5. - If the the user does not follow anyone, only their own habits will  be displayed  
+* Exceptions:   
+    5 - If the the user does not follow anyone, only their own habits will  be displayed  
 
 ## Use Case: View Map of Recent Followed Habit Events #
 * User Story - US 06.03.01
@@ -157,8 +157,8 @@ User Stories - US 03.01.01
     7. The screen displays the search results
     8. The user can request to follow users by clicking the plus button beside the displayed user name
     9. The user can go back by selecting a new option from the navigation drawer, or re-select the search bar to enter new a keyword(s) to search by
-* Exceptions: 
-    7. - If there are no results from whatever the user entered, a message asking the user to try searching with a different keyword(s)
+* Exceptions:  
+    7 - If there are no results from whatever the user entered, a message asking the user to try searching with a different keyword(s)
  
 ## Use Case: Approve Follow requests #  
 * User Stories - US 05.02.01  
@@ -201,7 +201,7 @@ User Stories: US 02.01.01, US 02.03.01, US 02.02.01, US 06.01.01
   4. App displays template for user to input information about habit event
   5. User enters details optional details: 20 character comment, picture, and/or location and clicks save
   6. App displays the details of the current habit again
-* Exceptions:    
+* Exceptions:      
   5 - User tries to enter more than 20 characters  
      5.1 -  App updates character count to zero, and shows toast informing user of the character limit -- none of the entered characters display
 
@@ -270,8 +270,8 @@ User Stories: US 04.02.01, US 04.03.01
      keyboard
   8. App displays habits that match the given criteria in scrollable list
 * Exceptions:  
-  7. User enters criteria that does not match any habit  
-      7.1 App shows empty list with message indicating no habits matching that criteria could be found
+  7 - User enters criteria that does not match any habit  
+      7.1 - App shows empty list with message indicating no habits matching that criteria could be found
 
 ## Use Case View Map Users of Habit Events #
 * User Story - US 06.02.01
