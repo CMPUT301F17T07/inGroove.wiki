@@ -216,6 +216,18 @@ User Stories: US 02.04.01
   2. User scrolls and selects habit event they want to view
   3. App displays details of that habit event
 
+## Use Case: Edit Habit Event #
+User Stories: US 02.05.01
+* Goal: Edit habit events 
+* Trigger: User hits edit button
+* Precondition: App showing habit event
+* Postcondition: Habit event is updated
+* Basic Flow:
+  1. User presses the edit button
+  2. App makes the Habit event fields editable
+  3. User edits the Habit Event fields 
+  4. User presses the done button
+  5. App goes back to showing the habit event
 
 ## Use Case: Delete Habit Event #
 User Stories: US 02.06.01  
