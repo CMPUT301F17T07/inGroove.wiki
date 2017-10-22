@@ -28,11 +28,30 @@
 ##### November 13th, 2017
 * Working prototype of app running 
 * Habits and habit events for one user
-* Use cases to be functional: 1, 2, 3, 4, 5, 6, 7, 10, 12, 13, 14, 15
+* Use cases to be functional:  
+    * Add new habit
+    * View habit details
+    * Edit habit details
+    * Delete habit
+    * View today's habits
+    * View habit stats
+    * Add habit event
+    * View habit event
+    * Edit habit event
+    * Delete habit event
+    * View habit history
+    * Search habit history
 
 
 ### Project Part 5
 ##### December 4th, 2017
 * Final app ready 
 * Social habit functionality 
-* Use cases to be functional: 8, 9, 11, 16, 17, 18, 19
+* Use cases to be functional: 
+    * View profile
+    * View followers
+    * View followed habits
+    * View map of recent habit events
+    * Follow user
+    * Create follow request
+    * View distance based habit events
