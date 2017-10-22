@@ -28,6 +28,7 @@
 ##### November 13th, 2017
 * Working prototype of app running 
 * Habits and habit events for one user
+* Offline activity syncing when network reconnects
 * Use cases to be functional:  
     * Add new habit
     * View habit details
@@ -41,12 +42,14 @@
     * Delete habit event
     * View habit history
     * Search habit history
+  
 
 
 ### Project Part 5
 ##### December 4th, 2017
 * Final app ready 
 * Social habit functionality 
+* Promo video completed
 * Use cases to be functional: 
     * View profile
     * View followers
