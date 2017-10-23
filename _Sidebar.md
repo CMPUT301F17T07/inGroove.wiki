@@ -8,6 +8,7 @@
   * [Glossary](Glossary)
 * Project Part 3
   * [UML Diagram](UML-Diagram)
+  * [WOW Factor](WOW-Factor)
 * Project Part 4
 * Project Part 5
 * Project Part 6
