@@ -9,7 +9,7 @@
 * Create git repository for project
 * Name app
 
-### Project Part 2
+### Project Part 2 - (COMPLETED)
 ##### October 13th, 2017
 * Detailed list of use cases
 * Initial mockup of UI
