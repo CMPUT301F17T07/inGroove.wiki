@@ -19,6 +19,8 @@ User Stories:  US 01.01.01, US 01.02.01, US 01.06.01
 4 - Title or Reason is longer than 20 characters  
 4.3 - Cutoff string at 20 characters.  
 4.4 - Warn the user the string is too large.  
+* Alternate flow:  
+    1. If the internet is unavailable to save changes, the system will cache the changes until the internet becomes available again.
 
 
 ## Use Case: View habit details #
@@ -52,7 +54,9 @@ User Stories:  US 01.04.01
 * Exceptions:  
 7 - The user empties a field such as dates or title.  
 7.1 - User can’t leave the edit screen until information is given.  
-7.2 - A cancel option is given so the user can return without saving.  
+7.2 - A cancel option is given so the user can return without saving.
+* Alternate flow:  
+    1. If the internet is unavailable to save changes, the system will cache the changes until the internet becomes available again.
 
 ## Use Case: Delete a habit #
 User Stories:  US 01.05.01
@@ -64,6 +68,8 @@ User Stories:  US 01.05.01
     1. Main screen displays the user’s habits.
     2. The user chooses the habit they want to delete by left swiping and choosing the delete option
     3. The habit is deleted and the user is brought back to the main screen.
+* Alternate flow:  
+    1. If the internet is unavailable to save changes, the system will cache the changes until the internet becomes available again.
 
 ## Use Case: See today’s habits #
 User Stories:  US 01.07.01
@@ -172,7 +178,9 @@ User Stories - US 03.01.01
   3. The User selects the follow request  
   4. The app prompts the User to approve or reject the follow request  
   5. The User approves the follow request  
-  6. The app adds the other User to the Users Followers  
+  6. The app adds the other User to the Users Followers 
+* Alternate flow:  
+    1. If the internet is unavailable to save the approval, the system will cache the approval until the internet becomes available again. 
 
 ## Use Case: Reject Follow requests #  
 * User Stories 
@@ -187,6 +195,8 @@ User Stories - US 03.01.01
   4. The app prompts the User to approve or reject the follow request  
   5. The User rejects the follow request  
   6. The app adds the other User to the Users Followers
+* Alternate flow:  
+    1. If the internet is unavailable to save the approval, the system will cache the approval until the internet becomes available again.
 
 ## Use Case: Add Habit Event #
 User Stories: US 02.01.01, US 02.03.01, US 02.02.01, US 06.01.01 
@@ -204,6 +214,8 @@ User Stories: US 02.01.01, US 02.03.01, US 02.02.01, US 06.01.01
 * Exceptions:      
   5 - User tries to enter more than 20 characters  
      5.1 -  App updates character count to zero, and shows toast informing user of the character limit -- none of the entered characters display
+* Alternate flow:  
+    1. If the internet is unavailable to save changes, the system will cache the changes until the internet becomes available again.
 
 ## Use Case: View Habit Event #
 User Stories: US 02.04.01
@@ -228,6 +240,8 @@ User Stories: US 02.05.01
   3. User edits the Habit Event fields 
   4. User presses the done button
   5. App goes back to showing the habit event
+* Alternate flow:  
+    1. If the internet is unavailable to save changes, the system will cache the changes until the internet becomes available again.
 
 ## Use Case: Delete Habit Event #
 User Stories: US 02.06.01  
@@ -239,6 +253,8 @@ User Stories: US 02.06.01
   1. The app is showing the Habit Event  
   2. The User presses the delete button  
   3. The app deletes the Habit Event  
+* Alternate flow:  
+    1. If the internet is unavailable to save changes, the system will cache the changes until the internet becomes available again.
 
 
 ## Use Case: View Habit History #
