@@ -10,5 +10,7 @@
   * [UML Diagram](UML-Diagram)
   * [WOW Factor](WOW-Factor)
 * Project Part 4
+  * [Implemented Features](Implemented-Features)
+  * [Release Planning](Release-Planning)
 * Project Part 5
 * Project Part 6
