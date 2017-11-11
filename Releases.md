@@ -30,7 +30,7 @@
 * Habits and habit events for one user
 * Offline activity syncing when network reconnects
 * Use cases to be functional:  
-    * Add new habit
+    * ~~Add new habit~~
     * View habit details
     * Edit habit details
     * Delete habit
