@@ -1,6 +1,6 @@
 The following pieces of software were used in the making of inGroove:
 
-* [jestDroid](https://github.com/searchbox-io/Jest/tree/master/jest-droid) (http://www.apache.org/licenses/LICENSE-2.0)
+* [jestDroid](https://github.com/searchbox-io/Jest/tree/master/jest-droid) Licence: (http://www.apache.org/licenses/LICENSE-2.0)
 * [Google Gson](https://github.com/google/gson) - License Apache 2.0
 * Elastic Search
 * [Snippets from the Android Documentation](https://developer.android.com/index.html)
