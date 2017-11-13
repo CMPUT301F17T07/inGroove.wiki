@@ -1,7 +1,14 @@
 ## Release Planning For Project Part 5 #
+
 * See All the People You Follow 
-* View Your Followers Activities 
-  * View Individual People You Follow
-* Search For More People To Follow
-* Allow Others to Follow You
-* View Your Followers Habits on a Map
+* View Your Followers Habits 
+  - Use Case: View Followed Habits
+* View Individual People You Follow 
+  - Use Case: View Follower
+* Search For More People To Follow 
+  - Use Case: Follow Someone
+* Allow Others to Follow You 
+  - Use Case: Approve Follow requests 
+  - Use Case: Reject Follow Request
+* View Your Followers Habits on a Map 
+  - Use Case: View Map of Recent Followed Habit Events
