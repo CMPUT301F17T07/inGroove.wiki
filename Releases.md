@@ -2,25 +2,25 @@
 
 ### Project Part 0 - (COMPLETED)
 ##### September 29th, 2017
-* Form development team
+* ~~Form development team~~
 
 ### Project Part 1 - (COMPLETED)
 ##### October 6th, 2017
-* Create git repository for project
-* Name app
+* ~~Create git repository for project~~
+* ~~Name app~~
 
 ### Project Part 2 - (COMPLETED)
 ##### October 13th, 2017
-* Detailed list of use cases
-* Initial mockup of UI
-* Release planning
-* Initial glossary update
+* ~~Detailed list of use cases~~
+* ~~Initial mockup of UI~~
+* ~~Release planning~~
+* ~~Initial glossary update~~
 
 
-### Project Part 3
+### Project Part 3 - (COMPLETED)
 ##### October 23rd, 2017
-* UML class diagram
-* Written unit tests for model classes  
+* ~~UML class diagram~~
+* ~~Written unit tests for model classes~~ 
 
 
 
@@ -30,7 +30,7 @@
 * Habits and habit events for one user
 * Offline activity syncing when network reconnects
 * Use cases to be functional:  
-    * ~~Add new habit~~
+    * Add new habit
     * View habit details
     * Edit habit details
     * Delete habit
