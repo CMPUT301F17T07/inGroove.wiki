@@ -12,3 +12,7 @@
   - Use Case: Reject Follow Request
 * View Your Followers Habits on a Map 
   - Use Case: View Map of Recent Followed Habit Events
+* Searching Your Habits
+  - Use Case: Search Habit History
+* Viewing Habit Event Data on a Map
+  - Use Case: View Habit Events Within 5km of User
