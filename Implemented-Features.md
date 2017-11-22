@@ -20,11 +20,5 @@
   - [Use Case: Edit Habit Event](Requirement-Details#use-case-edit-habit-event)
 * View Your Habits on a Map
   - [Use Case: View Map of Habit Events](Requirement-Details#use-case-view-map-users-of-habit-events)
-
-
-
-
-** someone needs to check where these fit in
-- Use Case: View Habit History
-- Use Case: Search Habit History
-- Use Case: View Habit Events Within 5km of User
+* View Habit History
+  - Use Case: View Habit History
