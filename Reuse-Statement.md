@@ -38,7 +38,7 @@ The following libraries were used in the making of inGroove:
 # Backend
 
 ### Queries
-  * Brief description - [YOUR SOURCE LINK]()
+  * Bool queries used to match multiple properties of an object within the inGroove Elasticsearch index - [Source](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-bool-query.html)
 ### InGroove
   * Method for accessing context within classes that are not descendants of activities - [Source](android-context-without-being-in-an-activity-and-other-activity-less-programmin)
   * Code made publicly available under the CC-BY-SA, compatible with the MIT license.
