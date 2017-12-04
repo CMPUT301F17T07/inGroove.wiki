@@ -64,5 +64,9 @@ The following libraries were used in the making of inGroove:
 ### JestClient Configuration
   * The official Jest Droid documentation was used to configure the JestClient to execute queries, put, get requests with the Elasticsearch server - [Source](https://github.com/searchbox-io/Jest/tree/master/jest#usage)
 
+### AsyncTask Extension
+  * Custom subclasses of AsyncTask were built around the code developed in Lab No. 6 which was originally forked from Joshua2ua - [Source](https://github.com/joshua2ua/lonelyTwitter)
+  * Our method for notifying classes upon background tasks completion was based on the code found here - [Source](https://stackoverflow.com/questions/12575068/how-to-get-the-result-of-onpostexecute-to-main-activity-because-asynctask-is-a)
+
 ### Field Analyzers
   * UserIDs were mapped as "not_analyzed" fields, where as Strings representing the names or comments of habit events or habits were mapped into a field that used Elasticsearch's standard analyzer - [Source](https://www.elastic.co/guide/en/elasticsearch/reference/current/analyzer.html)
