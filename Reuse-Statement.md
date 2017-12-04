@@ -16,7 +16,7 @@ The following libraries were used in the making of inGroove:
 # Backend
 
 ### Queries
- * [TBA]()
+  * Brief description - [YOUR SOURCE LINK]()
 ### Saving to Disk
   * Brief description - [YOUR SOURCE LINK]()
 ### Converting Bitmap to Byte Array
