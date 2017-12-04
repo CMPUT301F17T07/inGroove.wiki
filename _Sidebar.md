@@ -14,4 +14,5 @@
   * [Implemented Features, Part 4 Release](Implemented-Features)
 * Project Part 5
   * [Release Planning](Release-Planning)
-  * [Reuse Statement](Reuse-Statement)
+  * [Reuse Statement](Reuse-Statement)  
+  * [Contributions](Contributions)
