@@ -71,5 +71,5 @@ The following libraries were used in the making of inGroove:
 ### Field Analyzers
   * UserIDs were mapped as "not_analyzed" fields, where as Strings representing the names or comments of habit events or habits were mapped into a field that used Elasticsearch's standard analyzer - [Source](https://www.elastic.co/guide/en/elasticsearch/reference/current/analyzer.html)
 
-### NAME
+### Offline/Online Data Syncrhonization
   * Device/Server data synchronization was built using the command design pattern - [Source](https://sourcemaking.com/design_patterns/command)
