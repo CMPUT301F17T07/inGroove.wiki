@@ -24,37 +24,37 @@
 
 
 
-### Project Part 4
+### Project Part 4 - (COMPLETED)
 ##### November 13th, 2017
-* Working prototype of app running 
-* Habits and habit events for one user
-* Offline activity syncing when network reconnects
+* ~~Working prototype of app running~~
+* ~~Habits and habit events for one user~~
+* ~~Offline activity syncing when network reconnects~~
 * Use cases to be functional:  
-    * Add new habit
-    * View habit details
-    * Edit habit details
-    * Delete habit
-    * View today's habits
-    * View habit stats
-    * Add habit event
-    * View habit event
-    * Edit habit event
-    * Delete habit event
-    * View habit history
-    * Search habit history
+    * ~~Add new habit~~
+    * ~~View habit details~~
+    * ~~Edit habit details~~
+    * ~~Delete habit~~
+    * ~~View today's habits~~
+    * ~~View habit stats~~
+    * ~~Add habit event~~
+    * ~~View habit event~~
+    * ~~Edit habit event~~
+    * ~~Delete habit event~~
+    * ~~View habit history~~
+    * ~~Search habit history~~
   
 
 
-### Project Part 5
+### Project Part 5 - (COMPLETED)
 ##### December 4th, 2017
-* Final app ready 
-* Social habit functionality 
+* ~~Final app ready~~ 
+* ~~Social habit functionality~~ 
 * Promo video completed
 * Use cases to be functional: 
-    * View profile
-    * View followers
-    * View followed habits
-    * View map of recent habit events
-    * Follow user
-    * Create follow request
-    * View distance based habit events
+    * ~~View profile~~
+    * ~~View followers~~
+    * ~~View followed habits~~
+    * ~~View map of recent habit events~~
+    * ~~Follow user~~
+    * ~~Create follow request~~
+    * ~~View distance based habit events~~
