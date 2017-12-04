@@ -53,3 +53,5 @@ The following libraries were used in the making of inGroove:
   * The inGroove index mapping was based on the examples provided in the official ElasticSeach documentation - [Source](https://www.elastic.co/guide/en/elasticsearch/reference/current/mapping.html)
 ### JestClient Configuration
   * The official Jest Droid documentation was used to configure the JestClient to execute queries, put, get requests with the Elasticsearch server [Source](https://github.com/searchbox-io/Jest/tree/master/jest#usage)
+### Field Analyzers
+  * UserIDs were mapped as "not_analyzed" fields, where as Strings representing the names or comments of habit events or habits were mapped into a field that used Elasticsearch's standard analyzer [Source](https://www.elastic.co/guide/en/elasticsearch/reference/current/analyzer.html)
