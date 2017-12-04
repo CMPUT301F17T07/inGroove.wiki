@@ -12,6 +12,6 @@
   * [WOW Factor](WOW-Factor)
 * Project Part 4
   * [Implemented Features, Part 4 Release](Implemented-Features)
-  * [Release Planning](Release-Planning)
 * Project Part 5
+  * [Release Planning](Release-Planning)
   * [Reuse Statement](Reuse-Statement)
