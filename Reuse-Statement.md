@@ -47,6 +47,7 @@ The following libraries were used in the making of inGroove:
   * Method for conversion of JSON to a typed array list using GSON - [Source](gson-convert-from-json-to-a-typed-arraylistt)
   * Code made publicly available under the CC-BY-SA, compatible with the MIT license.
 ### Saving to Disk
+  * The process for saving and loading JSON data to hard disk storage was based upon the methods used in Lab No. 3 [Source](https://github.com/joshua2ua/lonelyTwitter)
   * Conversion of Bitmap objects to byte arrays for storage in local files and ElasticSearch (as strings) - [Source](https://stackoverflow.com/questions/13562429/how-many-ways-to-convert-bitmap-to-string-and-vice-versa)
   * Code made publicly available under the CC-BY-SA, compatible with the MIT license.
 ### Mapping/Re-Mapping Index
