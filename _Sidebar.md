@@ -14,6 +14,8 @@
 * Project Part 5
   * [Release Planning](Release-Planning)
   * [UML Diagram](UML-Diagram)
+  * [Final StoryBoard](Storyboard)  
+  * [Final Mockup](Interface-Mockup)
   * [Reuse Statement](Reuse-Statement)  
   * [Contributions](Contributions)
   * [Demo Video](Demo-Video)
