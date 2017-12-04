@@ -1,10 +1,26 @@
 The following libraries were used in the making of inGroove:
 
-* [jestDroid](https://github.com/searchbox-io/Jest/tree/master/jest-droid) - [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0)
-* [Google Gson](https://github.com/google/gson) - [Apache 2.0 License](https://github.com/google/gson/blob/master/LICENSE)
-* Elastic Search Licence: Apache License 2.0
-* [Snippets from the Android Documentation](https://developer.android.com/index.html)
-* [Joda-time](https://github.com/JodaOrg/joda-time) - [Apache 2.0 License](https://github.com/JodaOrg/joda-time/blob/master/LICENSE.txt)
+
+### jestDroid
+  * used to enable interfacing with ElasticSearch for searches and queries - [Source](https://github.com/searchbox-io/Jest/tree/master/jest-droid)
+  * Available under the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0.html), compatible with the MIT licence.
+  * No changes made to the jestDroid libraries.
+### Google GSON
+  * enables simple conversion of model classes and objects to easily store them as JSON objects and as files/records - [Source](https://github.com/google/gson)
+  * Available under the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0.html), compatible with the MIT licence.
+  * No changes made to the GSON libraries
+### Elastic Search
+  * framework for easy nosql record storage and retrieval over networks, used to enable user, habit, and habit event sharing and searching - [Source](https://www.elastic.co/products/elasticsearch)
+  * Available under the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0.html), compatible with the MIT licence.
+  * No changes made to the elastic search libraries
+### Android Documentation Examples
+  * Used to help understand the MVC model enabled by android activities. Enables real time responsive interfaces. - [Source](https://developer.android.com/index.html)
+  * Available under the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0.html), compatible with the MIT licence.
+  * Changes made as listed in the below classes
+### HabitStatsActivity 
+  * Use of joda time for week calculations - [Source](http://www.joda.org/joda-time/)
+  * Available under the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0.html), compatible with the MIT licence.
+  * No changes made to the joda time library
 
 # FrontEnd
 
