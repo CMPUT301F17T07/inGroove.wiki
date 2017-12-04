@@ -51,3 +51,5 @@ The following libraries were used in the making of inGroove:
   * Code made publicly available under the CC-BY-SA, compatible with the MIT license.
 ### Converting JSON to POJO
   * Brief description - [YOUR SOURCE LINK]()
+### JestClient Configuration
+  * The official Jest Droid documentation was used to configure the JestClient to execute queries, put, get requests with the Elasticsearch server [Source](https://github.com/searchbox-io/Jest/tree/master/jest#usage)
