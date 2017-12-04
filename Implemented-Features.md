@@ -1,4 +1,4 @@
-## Features That Are Implemented For Project Part 4 #
+## Features That Are New in Project Part 4 Release#
 
 * View/Edit Your Own Profile 
   - [Use Case: View Profile](Requirement-Details#use-case-view-profile)
@@ -21,4 +21,4 @@
 * View Your Habits on a Map
   - [Use Case: View Map of Habit Events](Requirement-Details#use-case-view-map-users-of-habit-events)
 * View Habit History
-  - Use Case: View Habit History
+  - [Use Case: View Habit History]
