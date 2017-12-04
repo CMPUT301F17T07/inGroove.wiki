@@ -40,19 +40,26 @@ The following libraries were used in the making of inGroove:
 ### Queries
   * Bool queries used to match multiple properties of an object within the inGroove Elasticsearch index--eg. follow objects needed to have a specified follower, followee, and status- [Source](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-bool-query.html)
   * Wildcard queries were to used to match habit names/comments...etc. [Source](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-wildcard-query.html)
+
 ### InGroove
   * Method for accessing context within classes that are not descendants of activities - [Source](android-context-without-being-in-an-activity-and-other-activity-less-programmin)
+
   * Code made publicly available under the CC-BY-SA, compatible with the MIT license.
 ### HabitEventManager, HabitManager
   * Method for conversion of JSON to a typed array list using GSON - [Source](gson-convert-from-json-to-a-typed-arraylistt)
   * Code made publicly available under the CC-BY-SA, compatible with the MIT license.
+
 ### Saving to Disk
-  * The process for saving and loading JSON data to hard disk storage was based upon the methods used in Lab No. 3 [Source](https://github.com/joshua2ua/lonelyTwitter)
+  * The process for saving and loading JSON data to hard disk storage was based upon the methods taught in Lab No. 3 -  [Source](https://github.com/joshua2ua/lonelyTwitter)
+  * Code for loading from disk was also based heavily upon the Android documentation on BufferedInputReader -  [Source](https://developer.android.com/reference/java/io/BufferedReader.html)
   * Conversion of Bitmap objects to byte arrays for storage in local files and ElasticSearch (as strings) - [Source](https://stackoverflow.com/questions/13562429/how-many-ways-to-convert-bitmap-to-string-and-vice-versa)
   * Code made publicly available under the CC-BY-SA, compatible with the MIT license.
+
 ### Mapping/Re-Mapping Index
   * The inGroove index mapping was based on the examples provided in the official ElasticSeach documentation - [Source](https://www.elastic.co/guide/en/elasticsearch/reference/current/mapping.html)
+
 ### JestClient Configuration
   * The official Jest Droid documentation was used to configure the JestClient to execute queries, put, get requests with the Elasticsearch server [Source](https://github.com/searchbox-io/Jest/tree/master/jest#usage)
+
 ### Field Analyzers
   * UserIDs were mapped as "not_analyzed" fields, where as Strings representing the names or comments of habit events or habits were mapped into a field that used Elasticsearch's standard analyzer [Source](https://www.elastic.co/guide/en/elasticsearch/reference/current/analyzer.html)
