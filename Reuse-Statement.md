@@ -49,7 +49,7 @@ The following libraries were used in the making of inGroove:
 ### Saving to Disk
   * Conversion of Bitmap objects to byte arrays for storage in local files and ElasticSearch (as strings) - [Source](https://stackoverflow.com/questions/13562429/how-many-ways-to-convert-bitmap-to-string-and-vice-versa)
   * Code made publicly available under the CC-BY-SA, compatible with the MIT license.
-### Converting JSON to POJO
-  * Brief description - [YOUR SOURCE LINK]()
+### Mapping/Re-Mapping Index
+  * The inGroove index mapping was based on the examples provided in the official ElasticSeach documentation - [Source](https://www.elastic.co/guide/en/elasticsearch/reference/current/mapping.html)
 ### JestClient Configuration
   * The official Jest Droid documentation was used to configure the JestClient to execute queries, put, get requests with the Elasticsearch server [Source](https://github.com/searchbox-io/Jest/tree/master/jest#usage)
