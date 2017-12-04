@@ -17,10 +17,6 @@ The following libraries were used in the making of inGroove:
   * Used to help understand the MVC model enabled by android activities. Enables real time responsive interfaces. - [Source](https://developer.android.com/index.html)
   * Available under the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0.html), compatible with the MIT licence.
   * Changes made as listed in the below classes
-### HabitStatsActivity 
-  * Use of joda time for week calculations - [Source](http://www.joda.org/joda-time/)
-  * Available under the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0.html), compatible with the MIT licence.
-  * No changes made to the joda time library
 
 # FrontEnd
 
