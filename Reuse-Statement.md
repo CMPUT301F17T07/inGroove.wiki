@@ -38,7 +38,8 @@ The following libraries were used in the making of inGroove:
 # Backend
 
 ### Queries
-  * Bool queries used to match multiple properties of an object within the inGroove Elasticsearch index - [Source](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-bool-query.html)
+  * Bool queries used to match multiple properties of an object within the inGroove Elasticsearch index--eg. follow objects needed to have a specified follower, followee, and status- [Source](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-bool-query.html)
+  * Wildcard queries were to used to match habit names/comments...etc. [Source](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-wildcard-query.html)
 ### InGroove
   * Method for accessing context within classes that are not descendants of activities - [Source](android-context-without-being-in-an-activity-and-other-activity-less-programmin)
   * Code made publicly available under the CC-BY-SA, compatible with the MIT license.
