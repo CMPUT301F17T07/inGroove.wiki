@@ -17,6 +17,7 @@ The following libraries were used in the making of inGroove:
   * Statement of changes. Map display code was only used as a guideline for helping to create own code to display user maps. The code for obtaining location updates was largely unchanged. Only some variable declaration locations and names were altered to fit this project.
 ### FollowRequestAdaptor and FollowAdapter
   * Custom adapter for list population with custom object data - [Source](https://www.journaldev.com/10416/android-listview-with-custom-adapter-example-tutorial)
+  * Content provider (JournalDev.com) required only attribution.
 
 
 # Backend
@@ -25,7 +26,7 @@ The following libraries were used in the making of inGroove:
   * Brief description - [YOUR SOURCE LINK]()
 ### Saving to Disk
   * Brief description - [YOUR SOURCE LINK]()
-### Converting Bitmap to Byte Array
-  * Brief description - [YOUR SOURCE LINK]()
+* Conversion of Bitmap objects to byte arrays for storage in local files and ElasticSearch (as strings) - [Source](https://stackoverflow.com/questions/13562429/how-many-ways-to-convert-bitmap-to-string-and-vice-versa)
+  * Code made publicly available under the CC-BY-SA, compatible with the MIT license.
 ### Converting JSON to POJO
   * Brief description - [YOUR SOURCE LINK]()
