@@ -8,8 +8,8 @@
 * Search For More People To Follow
   - [Use Case: Follow Someone](Requirement-Details#use-case-follow-someone)
 * Allow Others to Follow You 
-  - [Use Case: Approve Follow requests](Requirement-Details#use-case-approve-follow-request)
-  - [Use Case: Reject Follow Request](Requirement-Details#use-case-reject-follow-request)
+  - [Use Case: Approve Follow requests](Requirement-Details#use-case-approve-follow-requests)
+  - [Use Case: Reject Follow Request](Requirement-Details#use-case-reject-follow-requests)
 * View Your Followers Habits on a Map 
   - [Use Case: View Map of Recent Followed Habit Events](Requirement-Details#use-case-view-map-of-recent-followed-habit-events)
 * Searching Your Habits
