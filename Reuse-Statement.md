@@ -5,14 +5,17 @@ The following libraries were used in the making of inGroove:
   * used to enable interfacing with ElasticSearch for searches and queries - [Source](https://github.com/searchbox-io/Jest/tree/master/jest-droid)
   * Available under the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0.html), compatible with the MIT licence.
   * No changes made to the jestDroid libraries.
+
 ### Google GSON
   * enables simple conversion of model classes and objects to easily store them as JSON objects and as files/records - [Source](https://github.com/google/gson)
   * Available under the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0.html), compatible with the MIT licence.
   * No changes made to the GSON libraries
+
 ### Elastic Search
   * framework for easy nosql record storage and retrieval over networks, used to enable user, habit, and habit event sharing and searching - [Source](https://www.elastic.co/products/elasticsearch)
   * Available under the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0.html), compatible with the MIT licence.
   * No changes made to the elastic search libraries
+
 ### Android Documentation Examples
   * Used to help understand the MVC model enabled by android activities. Enables real time responsive interfaces. - [Source](https://developer.android.com/index.html)
   * Available under the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0.html), compatible with the MIT licence.
@@ -38,13 +41,13 @@ The following libraries were used in the making of inGroove:
 # Backend
 
 ### Queries
-  * Bool queries used to match multiple properties of an object within the inGroove Elasticsearch index--eg. follow objects needed to have a specified follower, followee, and status- [Source](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-bool-query.html)
-  * Wildcard queries were to used to match habit names/comments...etc. [Source](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-wildcard-query.html)
+  * Bool queries used to match multiple properties of an object within the inGroove Elasticsearch index--eg. follow objects needed to have a specified follower, followee, and status - [Source](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-bool-query.html)
+  * Wildcard queries were to used to match habit names/comments...etc. - [Source](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-wildcard-query.html)
 
 ### InGroove, Application Context
   * Method for accessing context within classes that are not descendants of activities - [Source](android-context-without-being-in-an-activity-and-other-activity-less-programmin)
-
   * Code made publicly available under the CC-BY-SA, compatible with the MIT license.
+
 ### HabitEventManager, HabitManager
   * Method for conversion of JSON to a typed array list using GSON - [Source](gson-convert-from-json-to-a-typed-arraylistt)
   * Code made publicly available under the CC-BY-SA, compatible with the MIT license.
@@ -59,7 +62,7 @@ The following libraries were used in the making of inGroove:
   * The inGroove index mapping was based on the examples provided in the official ElasticSeach documentation - [Source](https://www.elastic.co/guide/en/elasticsearch/reference/current/mapping.html)
 
 ### JestClient Configuration
-  * The official Jest Droid documentation was used to configure the JestClient to execute queries, put, get requests with the Elasticsearch server [Source](https://github.com/searchbox-io/Jest/tree/master/jest#usage)
+  * The official Jest Droid documentation was used to configure the JestClient to execute queries, put, get requests with the Elasticsearch server - [Source](https://github.com/searchbox-io/Jest/tree/master/jest#usage)
 
 ### Field Analyzers
-  * UserIDs were mapped as "not_analyzed" fields, where as Strings representing the names or comments of habit events or habits were mapped into a field that used Elasticsearch's standard analyzer [Source](https://www.elastic.co/guide/en/elasticsearch/reference/current/analyzer.html)
+  * UserIDs were mapped as "not_analyzed" fields, where as Strings representing the names or comments of habit events or habits were mapped into a field that used Elasticsearch's standard analyzer - [Source](https://www.elastic.co/guide/en/elasticsearch/reference/current/analyzer.html)
