@@ -11,7 +11,7 @@ All major tasks have been documented in the [Projects](https://github.com/CMPUT3
 ## Frontend team
 **Austin Crapo, Ashley Holgate, & Adam Otto**
 * Focused on developing the UI and the code to interact with the user
-* The major tasks were provided suitable views to display the data and provide controls for the user to interact with inside the application
+* The major tasks were providing appropriate views to display the data and to provide controls for the user to interact with their data--namely habits, habit events, followers...etc.
 * See [Part 5 - Frontend](https://github.com/CMPUT301F17T07/inGroove/projects/4) and [Part 4 - Frontend](https://github.com/CMPUT301F17T07/inGroove/projects/2) for specific details regarding their contributions
 
 
