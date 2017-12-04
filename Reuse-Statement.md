@@ -26,8 +26,7 @@ The following libraries were used in the making of inGroove:
 ### Queries
   * Brief description - [YOUR SOURCE LINK]()
 ### Saving to Disk
-  * Brief description - [YOUR SOURCE LINK]()
-* Conversion of Bitmap objects to byte arrays for storage in local files and ElasticSearch (as strings) - [Source](https://stackoverflow.com/questions/13562429/how-many-ways-to-convert-bitmap-to-string-and-vice-versa)
+  * Conversion of Bitmap objects to byte arrays for storage in local files and ElasticSearch (as strings) - [Source](https://stackoverflow.com/questions/13562429/how-many-ways-to-convert-bitmap-to-string-and-vice-versa)
   * Code made publicly available under the CC-BY-SA, compatible with the MIT license.
 ### Converting JSON to POJO
   * Brief description - [YOUR SOURCE LINK]()
