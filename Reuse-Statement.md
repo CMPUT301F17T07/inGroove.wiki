@@ -15,9 +15,9 @@ The following libraries were used in the making of inGroove:
   * Use of map and location code as provided by Android documentation examples  - [Source](https://github.com/googlesamples/android-play-location/tree/master/LocationUpdates)
   * Available under the Apache 2.0 License, compatible with the MIT licence.
   * Statement of changes. Map display code was only used as a guideline for helping to create own code to display user maps. The code for obtaining location updates was largely unchanged. Only some variable declaration locations and names were altered to fit this project.
-### FollowRequestAdaptor
+### FollowRequestAdaptor and FollowAdapter
   * Custom adapter for list population with custom object data - [Source](https://www.journaldev.com/10416/android-listview-with-custom-adapter-example-tutorial)
-  *
+
 
 # Backend
 
