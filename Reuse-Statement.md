@@ -66,7 +66,7 @@ The following libraries were used in the making of inGroove:
 
 ### AsyncTask Extension
   * Custom subclasses of AsyncTask were built around the code developed in Lab No. 6 which was originally forked from Joshua2ua - [Source](https://github.com/joshua2ua/lonelyTwitter)
-  * Our method for notifying classes upon background tasks completion was based on the code found here - [Source](https://stackoverflow.com/questions/12575068/how-to-get-the-result-of-onpostexecute-to-main-activity-because-asynctask-is-a)
+  * Our method for notifying classes upon background tasks completion was based on the code found here - [Source](https://stackoverflow.com/questions/12575068/how-to-get-the-result-of-onpostexecute-to-main-activity-because-asynctask-is-a) - The code is publicly available under the CC-BY-SA, compatible with the MIT license.
 
 ### Field Analyzers
   * UserIDs were mapped as "not_analyzed" fields, whereas Strings representing the names of comments or habit events or habits were mapped into a field that used Elasticsearch's standard analyzer - [Source](https://www.elastic.co/guide/en/elasticsearch/reference/current/analyzer.html)
