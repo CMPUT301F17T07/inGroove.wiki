@@ -69,7 +69,7 @@ The following libraries were used in the making of inGroove:
   * Our method for notifying classes upon background tasks completion was based on the code found here - [Source](https://stackoverflow.com/questions/12575068/how-to-get-the-result-of-onpostexecute-to-main-activity-because-asynctask-is-a)
 
 ### Field Analyzers
-  * UserIDs were mapped as "not_analyzed" fields, whereas Strings representing the names or comments of habit events or habits were mapped into a field that used Elasticsearch's standard analyzer - [Source](https://www.elastic.co/guide/en/elasticsearch/reference/current/analyzer.html)
+  * UserIDs were mapped as "not_analyzed" fields, whereas Strings representing the names of comments or habit events or habits were mapped into a field that used Elasticsearch's standard analyzer - [Source](https://www.elastic.co/guide/en/elasticsearch/reference/current/analyzer.html)
 
 ### Offline/Online Data Syncrhonization
   * Device/Server data synchronization was built using the command design pattern - [Source](https://sourcemaking.com/design_patterns/command)
