@@ -8,9 +8,9 @@ The following libraries were used in the making of inGroove:
 
 # FrontEnd
 
-### YOUR ACTIVITY NAME 1
+### YOUR ACTIVITY NAME NO. 1
   * Brief description - [YOUR SOURCE LINK]()
-### YOUR ACTIVITY NAME 1
+### YOUR ACTIVITY NAME NO. 2
   * Brief description - [YOUR SOURCE LINK]()
 
 # Backend
