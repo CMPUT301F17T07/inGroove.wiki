@@ -4,6 +4,7 @@ All major tasks have been documented in the [Projects](https://github.com/CMPUT3
 ## Backend team
 **Chris Walter & Fraser Bulbuc**
 * Focused on developing code to interact with Elasticsearch server and local storage on phone
+* A single DataManagerAPI Interface was developed and contained all the methods for the frontend team to interact with the data
 * See [Part 5 - Backend](https://github.com/CMPUT301F17T07/inGroove/projects/5) and [Part 4 - Backend](https://github.com/CMPUT301F17T07/inGroove/projects/3) for specific details regarding their contributions
 
 
