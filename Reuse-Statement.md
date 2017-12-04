@@ -2,17 +2,17 @@ The following libraries were used in the making of inGroove:
 
 
 ### jestDroid
-  * used to enable interfacing with ElasticSearch for searches and queries - [Source](https://github.com/searchbox-io/Jest/tree/master/jest-droid)
+  * Used to enable interfacing with ElasticSearch for searches and queries - [Source](https://github.com/searchbox-io/Jest/tree/master/jest-droid)
   * Available under the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0.html), compatible with the MIT licence.
   * No changes made to the jestDroid libraries.
 
 ### Google GSON
-  * enables simple conversion of model classes and objects to easily store them as JSON objects and as files/records - [Source](https://github.com/google/gson)
+  * Enables simple conversion of model classes and objects to easily store them as JSON objects and as files/records - [Source](https://github.com/google/gson)
   * Available under the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0.html), compatible with the MIT licence.
   * No changes made to the GSON libraries
 
 ### Elastic Search
-  * framework for easy nosql record storage and retrieval over networks, used to enable user, habit, and habit event sharing and searching - [Source](https://www.elastic.co/products/elasticsearch)
+  * Framework for easy nosql record storage and retrieval over networks, used to enable user, habit, and habit event sharing and searching - [Source](https://www.elastic.co/products/elasticsearch)
   * Available under the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0.html), compatible with the MIT licence.
   * No changes made to the elastic search libraries
 
