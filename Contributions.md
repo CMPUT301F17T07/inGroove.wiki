@@ -1,5 +1,5 @@
 ### This page outlines the major areas different members were focused on developing
-All major tasks have been documented in the [Projects](https://github.com/CMPUT301F17T07/inGroove/projects) section of the inGroove GitHub repository. Specific details regarding who handled what can be found there.
+All major tasks have been documented in the [Projects](https://github.com/CMPUT301F17T07/inGroove/projects) section of the inGroove GitHub repository--note that some projects have been marked as closed, but can still be viewed from the closed tab. Specific details regarding who handled what can be found there.
 
 ## Backend team
 **Chris Walter & Fraser Bulbuc**
