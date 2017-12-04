@@ -25,6 +25,12 @@ The following libraries were used in the making of inGroove:
 
 ### Queries
   * Brief description - [YOUR SOURCE LINK]()
+### InGroove
+  * Method for accessing context within classes that are not descendants of activities - [Source](android-context-without-being-in-an-activity-and-other-activity-less-programmin)
+  * Code made publicly available under the CC-BY-SA, compatible with the MIT license.
+### HabitEventManager, HabitManager
+  * Method for conversion of JSON to a typed array list using GSON - [Source](gson-convert-from-json-to-a-typed-arraylistt)
+  * Code made publicly available under the CC-BY-SA, compatible with the MIT license.
 ### Saving to Disk
   * Conversion of Bitmap objects to byte arrays for storage in local files and ElasticSearch (as strings) - [Source](https://stackoverflow.com/questions/13562429/how-many-ways-to-convert-bitmap-to-string-and-vice-versa)
   * Code made publicly available under the CC-BY-SA, compatible with the MIT license.
