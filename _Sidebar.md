@@ -15,4 +15,3 @@
   * [Release Planning](Release-Planning)
   * [Reuse Statement](Reuse-Statement)
 * Project Part 5
-* Project Part 6
